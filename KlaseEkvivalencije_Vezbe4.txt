@@ -1,0 +1,12 @@
+Validne klase ekvivalencije
+Ke		Opseg		Predstavnici		Izlaz
+1		0 - 1500	750, 543		195
+2		1500 - 5000	3250, 1821 		295
+3		5000 >		5005, 20000		0
+
+Nevalidne klase ekvivalencije
+Ke		Opseg		Predstavnici		Izlaz
+1		< 0 		-400			Greska
+2		tekst		"sadas"			Greska
+3		nepopunjeno	""			Greska
+
